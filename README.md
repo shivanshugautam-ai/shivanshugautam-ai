@@ -192,7 +192,7 @@ Explore my repositories to see more of my work and learning journey.
 
 ---
 
-## 📊 GitHub Metrics & Stats
+## 📊 GitHub Metrics & Stats Dashboard
 
 <table width="100%" cellpadding="10" cellspacing="0" border="0">
   <tr>
