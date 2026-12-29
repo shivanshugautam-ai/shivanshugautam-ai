@@ -232,7 +232,7 @@ HTML / CSS        █████░░░░░░░░░░░░░░░�
 [![Kaggle](https://img.shields.io/badge/KAGGLE-Explore%20my%20work-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/shivanshugautam2025)
 [![Medium](https://img.shields.io/badge/MEDIUM-Read%20my%20articles-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@shivanshgautam111997)
 [![Email](https://img.shields.io/badge/EMAIL-Send%20me%20a%20message-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivanshgautam111997@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-Follow%20me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivanshgautam111997-prog)
+[![GitHub](https://img.shields.io/badge/GITHUB-Follow%20me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivanshugautam-ai)
 
 </div>
 
