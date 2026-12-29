@@ -26,13 +26,13 @@
 
 
 <p>
-  <a href="https://github.com/shivanshgautam111997-prog">
-    <img src="https://komarev.com/ghpvc/?username=shivanshgautam111997-prog&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/shivanshugautam-ai">
+    <img src="https://komarev.com/ghpvc/?username=shivanshugautam-ai&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views" />
   </a>
-  <a href="https://github.com/shivanshgautam111997-prog?tab=followers">
-    <img src="https://img.shields.io/github/followers/shivanshgautam111997-prog?label=FOLLOWERS&style=for-the-badge&color=blue" alt="Followers" />
+  <a href="https://github.com/shivanshugautam-ai?tab=followers">
+    <img src="https://img.shields.io/github/followers/shivanshugautam-ai?label=FOLLOWERS&style=for-the-badge&color=blue" alt="Followers" />
   </a>
-  <a href="https://github.com/shivanshgautam111997-prog?tab=repositories">
+  <a href="https://github.com/shivanshugautam-ai?tab=repositories">
     <img src="https://img.shields.io/badge/PUBLIC%20REPOSITORIES-4-orange?style=for-the-badge" alt="Public repositories" />
   </a>
   <a href="https://portfolio.shivanshugautam.workers.dev/" target="_blank" rel="noopener noreferrer">
