@@ -198,9 +198,7 @@ Explore my repositories to see more of my work and learning journey.
   <tr>
     <td width="50%" valign="middle">
       <h3>Most Used Languages</h3>
-      <pre><code>                                            
-        
-                     
+      <pre><code>                                                     
 Python            █████████████████████████░░░░░░░░░░░  70%
 Jupyter Notebook  ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  17%
 HTML / CSS        █████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  13%</code></pre>
